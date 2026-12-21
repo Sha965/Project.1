@@ -48,7 +48,7 @@
 </head>
 <body>
   <main class="card">
-    <img src="https://cataas.com/cat" alt="صورة قطة لطيفة" />
+    <img src="628bfacd-94ed-4fd9-a2a7-0a5b08c128d2.jpeg />
     <div class="content">
       <h1>قطة لطيفة</h1>
       <p>قطة هادئة تحب النوم في الشمس والتجول في أرجاء البيت.</p>
